@@ -85,6 +85,8 @@ February 19th 2016. Please contact me before submitting your application.
 <h2>Current Activities and News</h2>
 
 <ul>
+	<li><a href="https://algleaner.github.io/">AlgLeaner</a> released, agentic algorithm designer in Lean</li>
+<li>My recent PhD graduate, Shishen Lin, winning the ACM SIGEVO Dissertation award (honourable mention)</li>
   <li>GECCO 2026 tutorial on theory of co-evolutionary algorithms with Alistair Benford <a href="https://pklehre.github.io/EC-Theory-UoB/assets/pdf/gecco2026-coevolution-tutorial.pdf">slides</a> </li>
   <li>PPSN 2026 tutorial on runtime analysis of population-baseed algorithms on complex fitness landscapes accepted</li>
   <li>GECCO paper with ROAR-NET WG4 theory group accepted</li>  
