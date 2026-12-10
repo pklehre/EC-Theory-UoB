@@ -3,7 +3,9 @@ layout: page
 title: Agentic Algorithm Design
 permalink: /AgenticAlgorithmDesign/
 description: 
-nav: false
+nav: true
+nav_order: 5
+nav_title: AlgLeaner  # label in the menu; the page keeps its own title
 news: false  # includes a list of news items
 latest_posts: false  # includes a list of the newest posts
 selected_papers: false # includes a list of papers marked as "selected={true}"
