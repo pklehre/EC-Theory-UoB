@@ -47,6 +47,14 @@ such as
  - [MOSA-EA](https://github.com/ChengCheng-Qin/mosa-ea) (a self-adaptive
    algorithm for single-objective, pseudo-Boolean optimisation)
 
+The mathematical capabilities of LLMs have improved dramatically over
+recent months. In addition, the Lean proof assistant can verify the
+correctness of AI-generated proofs. Recently, we have released
+AlgLeaner, a system for automated design of optimisation algorithms in
+Lean. The system is based on theory of evolutionary algorithms.
+
+ - [AlgLeaner](https://algleaner.github.io/) (software for automated algorithm design)
+
 Our research has been funded by the European Commission, and UKRI/EPSRC
 through a [Turing AI Acceleration
 Fellowship](https://www.gov.uk/government/publications/turing-artificial-intelligence-fellowships/turing-artificial-intelligence-fellowships).
